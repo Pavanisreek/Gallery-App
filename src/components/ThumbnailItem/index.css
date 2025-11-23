@@ -1,0 +1,21 @@
+/* Write your code here. */
+.liCon {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.but {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  outline: none;
+}
+
+.imagee {
+  height: 60px;
+  width: 60px;
+  opacity: 0.5;
+}
+.a {
+  opacity: 1;
+}
